@@ -1,0 +1,1 @@
+sorteig,desempat,moneda,decisió,elecció,empat,torn,sopar,dinar,pedra,paper,tisores,sí,no

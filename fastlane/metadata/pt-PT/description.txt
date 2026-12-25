@@ -1,0 +1,17 @@
+O Decide For Me ajuda a resolver escolhas do dia a dia em segundos no iPhone e no iPad. Escreve as tuas próprias opções ou escolhe um modelo rápido, toca em Decidir e obtém um resultado aleatório com retorno háptico.
+
+MODELOS DE UM TOQUE
+• Sim / Não para respostas imediatas
+• Moeda ao ar para o clássico Cara ou Coroa
+• Pedra · Papel · Tesoura para desempatar num instante
+• Lançar um D6 sempre que precisares de um dado de seis faces (1–6)
+
+LISTAS PRÓPRIAS SEM REPETIÇÕES SEGUIDAS
+• Cria a tua lista em Opções para decidir onde jantar, que filme ver ou quem joga primeiro
+• Entradas vazias e repetidas são filtradas automaticamente
+• Com duas ou mais opções ativas, o mesmo resultado nunca sai duas vezes consecutivas
+• Consulta as últimas 50 escolhas da sessão em Registo ou toca em Limpar a qualquer momento
+
+SIMPLES E PRIVADO
+• Sem conta, sem registo e sem publicidade
+• Sem recolha de dados pessoais: as tuas opções e o teu registo permanecem no dispositivo

@@ -1,0 +1,1 @@
+picker,choices,random,decision,heads,tails,straws,raffle,lots,tiebreaker,d6,takeaway,dinner,turn

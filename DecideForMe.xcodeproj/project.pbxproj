@@ -14,6 +14,8 @@
 		0A35E8260E3F450C8DF6F5FA /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5DFD608CFFF48D2A6E89D22 /* Haptics.swift */; };
 		C1714619CF484F88B73A0200 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D22D9E4A0F084C25AFC70E41 /* Assets.xcassets */; };
 		16FDE4C64D6F4650A991A21F /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 48BA6F0575334EED91574A57 /* Preview Assets.xcassets */; };
+		A18110022E50000100DF4E02 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A18110012E50000100DF4E01 /* Localizable.xcstrings */; };
+		A18110042E50000100DF4E04 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A18110032E50000100DF4E03 /* InfoPlist.xcstrings */; };
 		D97D0A3211AF44A28428D97A /* DeciderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4476F3BCD7ED45FA86D66BA9 /* DeciderTests.swift */; };
 /* End PBXBuildFile section */
 
@@ -36,6 +38,8 @@
 		D5DFD608CFFF48D2A6E89D22 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
 		D22D9E4A0F084C25AFC70E41 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		48BA6F0575334EED91574A57 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A18110012E50000100DF4E01 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		A18110032E50000100DF4E03 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		2C5220BF406A41798F0DFC95 /* DecideForMeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DecideForMeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		4476F3BCD7ED45FA86D66BA9 /* DeciderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeciderTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -84,6 +88,8 @@
 				3F9C57F8C4284B09BCE687C1 /* DeciderViewModel.swift */,
 				04BD7A1E02824D0D8563E41C /* Decider.swift */,
 				D5DFD608CFFF48D2A6E89D22 /* Haptics.swift */,
+				A18110012E50000100DF4E01 /* Localizable.xcstrings */,
+				A18110032E50000100DF4E03 /* InfoPlist.xcstrings */,
 				D22D9E4A0F084C25AFC70E41 /* Assets.xcassets */,
 				D3A1FA1987B543C8A63BD315 /* Preview Content */,
 			);
@@ -170,6 +176,56 @@
 			knownRegions = (
 				en,
 				Base,
+				ar,
+				bn,
+				ca,
+				cs,
+				da,
+				de,
+				el,
+				"en-AU",
+				"en-CA",
+				"en-GB",
+				es,
+				"es-MX",
+				fi,
+				fr,
+				"fr-CA",
+				gu,
+				he,
+				hi,
+				hr,
+				hu,
+				id,
+				it,
+				ja,
+				kn,
+				ko,
+				ml,
+				mr,
+				ms,
+				my,
+				nb,
+				nl,
+				or,
+				pa,
+				pl,
+				"pt-BR",
+				"pt-PT",
+				ro,
+				ru,
+				sk,
+				sl,
+				sv,
+				ta,
+				te,
+				th,
+				tr,
+				uk,
+				ur,
+				vi,
+				"zh-Hans",
+				"zh-Hant",
 			);
 			mainGroup = 1E4017E5E9CF41EF9DAEF8A9;
 			productRefGroup = 91FA95B746124CF7A3E71846 /* Products */;
@@ -189,6 +245,8 @@
 			files = (
 				16FDE4C64D6F4650A991A21F /* Preview Assets.xcassets in Resources */,
 				C1714619CF484F88B73A0200 /* Assets.xcassets in Resources */,
+				A18110022E50000100DF4E02 /* Localizable.xcstrings in Resources */,
+				A18110042E50000100DF4E04 /* InfoPlist.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -363,6 +421,7 @@
 				DEVELOPMENT_TEAM = 4R42A425CK;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Decide For Me";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -392,6 +451,7 @@
 				DEVELOPMENT_TEAM = 4R42A425CK;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Decide For Me";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

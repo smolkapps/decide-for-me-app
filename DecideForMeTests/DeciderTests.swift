@@ -330,4 +330,54 @@ final class DeciderTests: XCTestCase {
             .maintenance(title: "Paused", message: "Down briefly")
         )
     }
+
+    @MainActor
+    func testVersionEnforcerResolvesPerLocaleI18nAndIgnoresBoilerplateEnglishOnForeignLocales() {
+        let enforcer = VersionEnforcer.shared
+        let policy = VersionPolicy(
+            minSupportedVersion: "1.2.0",
+            latestVersion: "1.2.0",
+            blockedVersions: nil,
+            maintenanceMode: false,
+            maintenanceTitle: nil,
+            maintenanceMessage: nil,
+            storeUrlIos: "itms-apps://itunes.apple.com/app/id6785593979",
+            storeUrlFallback: nil,
+            hardUpdateTitle: "Update Required",
+            hardUpdateMessage: "This version of Decide For Me is no longer supported. Please update to continue.",
+            softUpdateTitle: nil,
+            softUpdateMessage: nil,
+            i18n: [
+                "ja": LocalizedVersionCopy(
+                    hardUpdateTitle: "アップデートが必要です",
+                    hardUpdateMessage: "最新バージョンへの更新をお願いします。"
+                ),
+                "no": LocalizedVersionCopy(
+                    hardUpdateTitle: "Oppdatering kreves",
+                    hardUpdateMessage: "Oppdater for å fortsette."
+                )
+            ]
+        )
+
+        if case .hardUpdate(let jaTitle, let jaMessage, _) = enforcer.evaluate(
+            policy: policy,
+            currentVersion: "1.0.0",
+            preferredLocale: "ja-JP"
+        ) {
+            XCTAssertEqual(jaTitle, "アップデートが必要です")
+            XCTAssertEqual(jaMessage, "最新バージョンへの更新をお願いします。")
+        } else {
+            XCTFail("Expected localized ja hardUpdate")
+        }
+
+        if case .hardUpdate(let nbTitle, _, _) = enforcer.evaluate(
+            policy: policy,
+            currentVersion: "1.0.0",
+            preferredLocale: "nb-NO"
+        ) {
+            XCTAssertEqual(nbTitle, "Oppdatering kreves")
+        } else {
+            XCTFail("Expected nb-NO to match 'no' i18n copy")
+        }
+    }
 }

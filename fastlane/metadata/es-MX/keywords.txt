@@ -1,0 +1,1 @@
+águila,sol,cara,cruz,sorteo,aleatorio,desempate,cena,comida,turno,piedra,papel,tijeras,d6

@@ -35,7 +35,7 @@ final class DeciderViewModel: ObservableObject {
         !options.isEmpty && !isSpinning
     }
 
-    init(decider: Decider = Decider(options: ["Yes", "No"], historyCap: 50)) {
+    init(decider: Decider = Decider(options: DecisionPreset.yesNo.options, historyCap: 50)) {
         self.decider = decider
         options = decider.options
         history = decider.history

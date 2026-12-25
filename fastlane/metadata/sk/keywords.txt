@@ -1,0 +1,1 @@
+žrebovanie,hlava,znak,náhoda,rozhodnutie,večera,poradie,kameň,papier,nožnice,áno,nie,d6

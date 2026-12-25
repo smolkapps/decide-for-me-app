@@ -1,0 +1,1 @@
+cifra,grb,žreb,odločitev,večerja,vrsta,kamen,škarje,papir,da,ne,d6,možnosti

@@ -1,0 +1,1 @@
+cara,coroa,sortear,escolha,decisão,jantar,almoço,vez,pedra,papel,tesoura,sim,não,d6

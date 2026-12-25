@@ -1,0 +1,1 @@
+moeda,sortear,escolher,decisão,jantar,almoço,vez,pedra,papel,tesoura,sim,não,d6,desempate

@@ -1,0 +1,17 @@
+Decide For Me t'ajuda a resoldre decisions quotidianes en pocs segons a l'iPhone i l'iPad. Escriu les teves opcions o tria un joc predefinit, toca Decideix i obtén una resposta a l'atzar amb resposta hàptica.
+
+PREDEFINITS D'UN SOL TOC
+• Sí / No per a respostes ràpides
+• Cara o creu per llançar la moneda clàssica
+• Pedra · Paper · Tisores per desempatar a l'instant
+• Tira un D6 quan necessitis un dau de sis cares (1–6)
+
+OPCIONS PRÒPIES I SENSE REPETICIONS SEGUIDES
+• Crea la teva llista a Opcions per triar on sopar, quina pel·lícula veure o qui comença
+• Les entrades buides i duplicades es descarten automàticament
+• Amb dues o més opcions actives, no es repeteix el mateix resultat dues vegades seguides
+• Consulta les últimes 50 tries a Historial durant la sessió o toca Esborra quan vulguis
+
+PRIVAT I DIRECTE
+• Sense comptes, sense registre i sense anuncis
+• Cap recollida de dades personals: les teves opcions i l'historial es queden al dispositiu

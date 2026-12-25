@@ -24,6 +24,40 @@ struct DecideForMeApp: App {
 
 // MARK: - Startup Version Enforcement
 
+public struct LocalizedVersionCopy: Codable, Equatable {
+    public let maintenanceTitle: String?
+    public let maintenanceMessage: String?
+    public let hardUpdateTitle: String?
+    public let hardUpdateMessage: String?
+    public let softUpdateTitle: String?
+    public let softUpdateMessage: String?
+
+    public init(
+        maintenanceTitle: String? = nil,
+        maintenanceMessage: String? = nil,
+        hardUpdateTitle: String? = nil,
+        hardUpdateMessage: String? = nil,
+        softUpdateTitle: String? = nil,
+        softUpdateMessage: String? = nil
+    ) {
+        self.maintenanceTitle = maintenanceTitle
+        self.maintenanceMessage = maintenanceMessage
+        self.hardUpdateTitle = hardUpdateTitle
+        self.hardUpdateMessage = hardUpdateMessage
+        self.softUpdateTitle = softUpdateTitle
+        self.softUpdateMessage = softUpdateMessage
+    }
+
+    enum CodingKeys: String, CodingKey {
+        case maintenanceTitle = "maintenance_title"
+        case maintenanceMessage = "maintenance_message"
+        case hardUpdateTitle = "hard_update_title"
+        case hardUpdateMessage = "hard_update_message"
+        case softUpdateTitle = "soft_update_title"
+        case softUpdateMessage = "soft_update_message"
+    }
+}
+
 public struct VersionPolicy: Codable, Equatable {
     public let minSupportedVersion: String
     public let latestVersion: String
@@ -37,6 +71,37 @@ public struct VersionPolicy: Codable, Equatable {
     public let hardUpdateMessage: String?
     public let softUpdateTitle: String?
     public let softUpdateMessage: String?
+    public let i18n: [String: LocalizedVersionCopy]?
+
+    public init(
+        minSupportedVersion: String,
+        latestVersion: String,
+        blockedVersions: [String]? = nil,
+        maintenanceMode: Bool? = nil,
+        maintenanceTitle: String? = nil,
+        maintenanceMessage: String? = nil,
+        storeUrlIos: String? = nil,
+        storeUrlFallback: String? = nil,
+        hardUpdateTitle: String? = nil,
+        hardUpdateMessage: String? = nil,
+        softUpdateTitle: String? = nil,
+        softUpdateMessage: String? = nil,
+        i18n: [String: LocalizedVersionCopy]? = nil
+    ) {
+        self.minSupportedVersion = minSupportedVersion
+        self.latestVersion = latestVersion
+        self.blockedVersions = blockedVersions
+        self.maintenanceMode = maintenanceMode
+        self.maintenanceTitle = maintenanceTitle
+        self.maintenanceMessage = maintenanceMessage
+        self.storeUrlIos = storeUrlIos
+        self.storeUrlFallback = storeUrlFallback
+        self.hardUpdateTitle = hardUpdateTitle
+        self.hardUpdateMessage = hardUpdateMessage
+        self.softUpdateTitle = softUpdateTitle
+        self.softUpdateMessage = softUpdateMessage
+        self.i18n = i18n
+    }
 
     enum CodingKeys: String, CodingKey {
         case minSupportedVersion = "min_supported_version"
@@ -51,6 +116,34 @@ public struct VersionPolicy: Codable, Equatable {
         case hardUpdateMessage = "hard_update_message"
         case softUpdateTitle = "soft_update_title"
         case softUpdateMessage = "soft_update_message"
+        case i18n
+    }
+
+    public func localizedCopy(for localeIdentifier: String) -> LocalizedVersionCopy? {
+        guard let i18n, !i18n.isEmpty else { return nil }
+        let normalized = localeIdentifier.replacingOccurrences(of: "_", with: "-")
+        if let exact = i18n[normalized] ?? i18n[localeIdentifier] {
+            return exact
+        }
+        let parts = normalized.split(separator: "-")
+        if parts.count >= 2 {
+            let twoPart = "\(parts[0])-\(parts[1])"
+            if let match = i18n[twoPart] {
+                return match
+            }
+        }
+        if let base = parts.first.map(String.init) {
+            if let match = i18n[base] {
+                return match
+            }
+            if base == "nb", let noMatch = i18n["no"] {
+                return noMatch
+            }
+            if base == "no", let nbMatch = i18n["nb"] {
+                return nbMatch
+            }
+        }
+        return nil
     }
 }
 
@@ -73,6 +166,18 @@ public final class VersionEnforcer: ObservableObject {
     private var dismissedSoftVersion: String?
     private let fallbackStoreURL = URL(string: "https://apps.apple.com/app/id6785593979")!
     private var foregroundObserver: NSObjectProtocol?
+    private static let posixLocale = Locale(identifier: "en_US_POSIX")
+    private static let boilerplateEnglishCopy: Set<String> = [
+        "Scheduled Maintenance",
+        "Decide For Me is undergoing scheduled maintenance.",
+        "Decide For Me services are undergoing scheduled maintenance.",
+        "Update Required",
+        "This version of Decide For Me is no longer supported. Please update to continue.",
+        "A newer version of Decide For Me is required to continue.",
+        "New Version Available",
+        "Update Available",
+        "A newer version of Decide For Me is available."
+    ]
 
     public init() {
         foregroundObserver = NotificationCenter.default.addObserver(
@@ -101,7 +206,9 @@ public final class VersionEnforcer: ObservableObject {
 
     public func checkForUpdates(force: Bool = false) async {
         guard NSClassFromString("XCTestCase") == nil,
-              !CommandLine.arguments.contains(where: { $0.lowercased() == "-uitesting" }),
+              !CommandLine.arguments.contains(where: {
+                  $0.lowercased(with: Self.posixLocale) == "-uitesting"
+              }),
               let url = policyURL else { return }
         if !force, let last = lastCheckTime, Date().timeIntervalSince(last) < throttleInterval {
             return
@@ -123,11 +230,40 @@ public final class VersionEnforcer: ObservableObject {
         }
     }
 
-    public func evaluate(policy: VersionPolicy, currentVersion: String) -> EnforcementAction {
+    public func evaluate(
+        policy: VersionPolicy,
+        currentVersion: String,
+        preferredLocale: String = Bundle.main.preferredLocalizations.first ?? Locale.current.identifier
+    ) -> EnforcementAction {
+        let localeOverride = policy.localizedCopy(for: preferredLocale)
+        let isEnglish = preferredLocale
+            .lowercased(with: Self.posixLocale)
+            .hasPrefix("en")
+
+        func resolve(i18nValue: String?, rootValue: String?, fallback: String) -> String {
+            if let i18nValue, !i18nValue.isEmpty {
+                return i18nValue
+            }
+            if let rootValue, !rootValue.isEmpty {
+                if isEnglish || !Self.boilerplateEnglishCopy.contains(rootValue) {
+                    return rootValue
+                }
+            }
+            return fallback
+        }
+
         if policy.maintenanceMode == true {
             return .maintenance(
-                title: policy.maintenanceTitle ?? "Scheduled Maintenance",
-                message: policy.maintenanceMessage ?? "Decide For Me is undergoing scheduled maintenance."
+                title: resolve(
+                    i18nValue: localeOverride?.maintenanceTitle,
+                    rootValue: policy.maintenanceTitle,
+                    fallback: String(localized: "Scheduled Maintenance", comment: "Title shown when the app is temporarily in maintenance mode")
+                ),
+                message: resolve(
+                    i18nValue: localeOverride?.maintenanceMessage,
+                    rootValue: policy.maintenanceMessage,
+                    fallback: String(localized: "Decide For Me is undergoing scheduled maintenance.", comment: "Message shown when the app is undergoing scheduled maintenance")
+                )
             )
         }
 
@@ -137,25 +273,57 @@ public final class VersionEnforcer: ObservableObject {
 
         if let blocked = policy.blockedVersions, blocked.contains(currentVersion) {
             return .hardUpdate(
-                title: policy.hardUpdateTitle ?? "Update Required",
-                message: policy.hardUpdateMessage ?? "This version of Decide For Me is no longer supported. Please update to continue.",
+                title: resolve(
+                    i18nValue: localeOverride?.hardUpdateTitle,
+                    rootValue: policy.hardUpdateTitle,
+                    fallback: String(localized: "Update Required", comment: "Title for mandatory app update screen")
+                ),
+                message: resolve(
+                    i18nValue: localeOverride?.hardUpdateMessage,
+                    rootValue: policy.hardUpdateMessage,
+                    fallback: String(localized: "This version of Decide For Me is no longer supported. Please update to continue.", comment: "Message shown when a specific installed app version has been blocked")
+                ),
                 url: targetURL
             )
         }
 
         if compareSemVer(currentVersion, policy.minSupportedVersion) == .orderedAscending {
             return .hardUpdate(
-                title: policy.hardUpdateTitle ?? "Update Required",
-                message: policy.hardUpdateMessage ?? "A newer version of Decide For Me is required to continue.",
+                title: resolve(
+                    i18nValue: localeOverride?.hardUpdateTitle,
+                    rootValue: policy.hardUpdateTitle,
+                    fallback: String(localized: "Update Required", comment: "Title for mandatory app update screen")
+                ),
+                message: resolve(
+                    i18nValue: localeOverride?.hardUpdateMessage,
+                    rootValue: policy.hardUpdateMessage,
+                    fallback: String(localized: "A newer version of Decide For Me is required to continue.", comment: "Message shown when installed version is older than minimum supported version")
+                ),
                 url: targetURL
             )
         }
 
         if compareSemVer(currentVersion, policy.latestVersion) == .orderedAscending,
            dismissedSoftVersion != policy.latestVersion {
+            let localizedSoftMessage = String(
+                format: String(
+                    localized: "A newer version of Decide For Me (%@) is available.",
+                    comment: "Soft update prompt message with latest version number placeholder"
+                ),
+                locale: .current,
+                policy.latestVersion
+            )
             return .softUpdate(
-                title: policy.softUpdateTitle ?? "New Version Available",
-                message: policy.softUpdateMessage ?? "A newer version of Decide For Me (\(policy.latestVersion)) is available.",
+                title: resolve(
+                    i18nValue: localeOverride?.softUpdateTitle,
+                    rootValue: policy.softUpdateTitle,
+                    fallback: String(localized: "New Version Available", comment: "Title for optional app update alert")
+                ),
+                message: resolve(
+                    i18nValue: localeOverride?.softUpdateMessage,
+                    rootValue: policy.softUpdateMessage,
+                    fallback: localizedSoftMessage
+                ),
                 url: targetURL,
                 version: policy.latestVersion
             )
@@ -212,8 +380,11 @@ public struct VersionEnforcementModifier: ViewModifier {
                         Button {
                             UIApplication.shared.open(url)
                         } label: {
-                            Text("Update Now")
+                            Text("Update Now", comment: "Button title to open the App Store and update immediately")
                                 .font(.headline)
+                                .multilineTextAlignment(.center)
+                                .lineLimit(2)
+                                .minimumScaleFactor(0.85)
                                 .frame(maxWidth: .infinity)
                                 .padding()
                                 .background(.blue, in: RoundedRectangle(cornerRadius: 14))
@@ -232,6 +403,8 @@ public struct VersionEnforcementModifier: ViewModifier {
                             .foregroundStyle(.orange)
                         Text(title)
                             .font(.title2.bold())
+                            .multilineTextAlignment(.center)
+                            .padding(.horizontal, 24)
                         Text(message)
                             .font(.body)
                             .multilineTextAlignment(.center)
@@ -252,11 +425,11 @@ public struct VersionEnforcementModifier: ViewModifier {
             ),
             actions: {
                 if case .softUpdate(_, _, let url, _) = enforcer.activeAction {
-                    Button("Update") {
+                    Button(String(localized: "Update", comment: "Button in optional update alert to open App Store")) {
                         UIApplication.shared.open(url)
                         enforcer.dismissSoftUpdate()
                     }
-                    Button("Not Now", role: .cancel) {
+                    Button(String(localized: "Not Now", comment: "Cancel button in optional update alert"), role: .cancel) {
                         enforcer.dismissSoftUpdate()
                     }
                 }

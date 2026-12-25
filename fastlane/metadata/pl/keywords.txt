@@ -1,0 +1,1 @@
+orzeł,reszka,los,decyzja,opcje,obiad,kolacja,kolejka,kamień,papier,nożyce,tak,nie,kostka

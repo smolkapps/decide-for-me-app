@@ -1,0 +1,17 @@
+Decide For Me ratkaisee arjen valinnat sekunneissa iPhonella ja iPadilla. Kirjoita omat vaihtoehtosi tai valitse valmis esiasetus, napauta Päätä ja saat selkeän satunnaistuloksen haptisella palautteella.
+
+YHDEN NAPAUTUKSEN PIKAVALINNAT
+• Kyllä / Ei nopeisiin kysymyksiin
+• Kolikonheitto perinteiseen Kruuna vai Klaava -arvontaan
+• Kivi · Paperi · Sakset nopeaan ratkaisuun
+• Heitä D6-noppaa, kun tarvitset lukua 1–6
+
+OMAT VAIHTOEHDOT ILMAN PERÄKKÄISTÄ TOISTOA
+• Kokoa Vaihtoehdot-listalle ruokapaikat, elokuvat tai pelaajien vuorot
+• Tyhjät rivit ja kaksoiskappaleet suodatetaan automaattisesti pois
+• Kun vaihtoehtoja on vähintään kaksi, sama tulos ei osu kahdesti peräkkäin
+• Selaa istunnon 50 viimeisintä arvontaa Historia-osiossa tai nollaa ne napauttamalla Tyhjennä
+
+YKSITYINEN JA SELKEÄ
+• Ei käyttäjätiliä, ei kirjautumista eikä mainoksia
+• Ei henkilötietojen keruuta — vaihtoehtosi ja historiasi pysyvät laitteellasi

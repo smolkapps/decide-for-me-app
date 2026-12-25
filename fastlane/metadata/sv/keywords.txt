@@ -1,0 +1,1 @@
+krona,klave,lottning,beslut,middag,tur,sten,sax,påse,ja,nej,t6,d6,slump

@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-25",
+  "source_locale": "en-US",
+  "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+  "policy_summary": {
+    "app_id": "6785593979",
+    "bundle_id": "org.smolkin.DecideForMe",
+    "data_collection": "none",
+    "accounts_required": false,
+    "ads": false,
+    "in_app_purchases": false,
+    "subscriptions": false,
+    "external_ai": false,
+    "network_calls": [
+      "GET https://smolkapps.com/api/versions/decide-for-me.json (anonymous static startup version-enforcement JSON)"
+    ],
+    "privacy_url": "https://www.smolkin.org/legal/privacy/",
+    "support_url": "https://www.smolkin.org/support/",
+    "marketing_url": "https://smolkapps.com/"
+  },
+  "locales": {
+    "ar-SA": {
+      "in_app_locale": "ar",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "8b67ed2b16ef069813e00507d9b96998459d2cfcd352e706f1d8581d9179f8d3",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "bn-BD": {
+      "in_app_locale": "bn",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "8999baa734723d67f097a81c2abab9260f25ebed8e876db84efb7a6d1c5a7c43",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "ca": {
+      "in_app_locale": "ca",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "9b752504e796b985c78f414233e482c2b544376f1ef44b9d0562407b09e88956",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "cs": {
+      "in_app_locale": "cs",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "50a191c57fcbc13fa02f0075b95a8a13f4e6b2f58f226193ca72623fbd80dfa5",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "da": {
+      "in_app_locale": "da",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "338f94763ae2f430b809bea22aa00b582bab5118e8dd8f904baf0632fcccd895",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "de-DE": {
+      "in_app_locale": "de",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "6d9ff3c42666f8c93e53d024ea6e4b16793761f7639f1924ffeb4e237ccf2418",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "el": {
+      "in_app_locale": "el",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "6b93378b68a474bb6f159c94ed908ae7cc30d0c57592937bed4fb6c3b4984b7e",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "en-AU": {
+      "in_app_locale": "en-AU",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "238cd0a86a0eda01b610863b0dd019c4293e9035d49d7031449546f109151574",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "en-CA": {
+      "in_app_locale": "en-CA",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "f165296cf5e8fb6be26a1026326f8e7ad9e3ff8b53024913fbdce8e421c9357f",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "en-GB": {
+      "in_app_locale": "en-GB",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "4bc0eaa70ce2084966c2fc4e2c516e0e394c4c9e2cebc4628075eb955bea8bf9",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "en-US": {
+      "in_app_locale": "en",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "a0f24c77ed85b270fdcf50352008bdd8630a97d783b448229ee4f63775db6245",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "es-ES": {
+      "in_app_locale": "es",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "c8c81b46bdbf7b24e093f5a0115bac00ce43dfb66b330768b8dfd80080e1e5ba",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "es-MX": {
+      "in_app_locale": "es-MX",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "15d32574437932e3db89858a5f32b61904bc75c82026111dee7d859c8b0fa73b",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "fi": {
+      "in_app_locale": "fi",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "81e0d605343935a0af0e000be47f63f298fb82ccd74c32954c590f53460ee997",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "fr-CA": {
+      "in_app_locale": "fr-CA",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "467f8cbf8ea34780a8d4cc2abbcdda7a98b8450536e866120787aaa2135924cd",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "fr-FR": {
+      "in_app_locale": "fr",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "3ae2d85935761e7e6c6d73e3172aac6c6516a945ee31751377f549374c0427b0",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "gu-IN": {
+      "in_app_locale": "gu",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "4f1b73ec77b497d9b5098c644d599d334cab0b398cd4cb354f033a45ffd92e67",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "he": {
+      "in_app_locale": "he",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "c9004b43e9aed31666bdc6fe344b3579535bf881d1893ca5b0fa2a6bafe23d71",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "hi": {
+      "in_app_locale": "hi",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "5b9c7875ca3dddeaab031c7237e5be6fffe2878d6c4ea638444868283254f49c",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "hr": {
+      "in_app_locale": "hr",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "2674e26b4a80bf03bbba2e18ec3d7ba44b7fde2f0f6be851df2d9196e1efcdf5",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "hu": {
+      "in_app_locale": "hu",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "f32ab15cf79189d50c08d97ab436ccb956b882c6f0aa85a1a874e77cd3e3ac90",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "id": {
+      "in_app_locale": "id",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "a5010d30e6c758aec8c5780024b0f83f59d5169593427c4e6c00bdfaf0819301",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "it": {
+      "in_app_locale": "it",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "23993a32614ba45b909d8463ecc1e61c469e2103ee48c9d23a8451abe7dc64bb",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "ja": {
+      "in_app_locale": "ja",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "c08ac75e89cfc45c0c1d2ffa96ca35b448b534657d200eef64e7f5f7f58c4e3d",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "kn-IN": {
+      "in_app_locale": "kn",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "f588c7a88c4a8c0026efbe8745f2732d99d1235e0deccb84c81bf8bd65f51a8d",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "ko": {
+      "in_app_locale": "ko",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "c5be10546a5dd5f3ca0a03a0ebc1efcc5d7d70a8eeec6504b42bfc1c39b03b52",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "ml-IN": {
+      "in_app_locale": "ml",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "f1a0ccce62f262d564c267563f32487c22f6d35570a80f4be3099cbeab7fcbf2",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "mr-IN": {
+      "in_app_locale": "mr",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "ecf0d957cd6160d4f558d6a04cd5a9c22b9459d964e6bbf1bffc5ff46ad99efc",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "ms": {
+      "in_app_locale": "ms",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "345c839cac035a224086d1bc1057d24e4baefb0cddbef53fcdefb80d389cbaec",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "nl-NL": {
+      "in_app_locale": "nl",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "d1b1a57cfb2109465c2ba858d2488dc93125e5a717022921edeec75deef09d9c",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "no": {
+      "in_app_locale": "nb",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "9d0aa52c58b6d3d6ae7d56b3cb3ebbaaebde3acf2af852e0a6a15d277c4d0ba6",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "or-IN": {
+      "in_app_locale": "or",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "512659bc67a70a76c35366ec5554cb6a72eb61d0daf496e15f32fccc88517a26",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "pa-IN": {
+      "in_app_locale": "pa",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "bc3a237662547c6bec519856eeb67f5bc04e9086dea2edd220e4e4f5eb3169c5",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "pl": {
+      "in_app_locale": "pl",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "bbd230145132fac416d189e486b001606cbcb691143f9da8a88d55712667f10f",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "pt-BR": {
+      "in_app_locale": "pt-BR",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "0f560d8b133f191181d860f8987a034704d46c62c61fa500252fa2a3456be56a",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "pt-PT": {
+      "in_app_locale": "pt-PT",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "07d4e2c6565170742e237a404dfee383a944d926daf1b156720cd57e61d5aa6a",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "ro": {
+      "in_app_locale": "ro",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "f7699c87be5bba1cec120062ac66c6d2d5015391f89f8df439fbd50f25e3f0e3",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "ru": {
+      "in_app_locale": "ru",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "2d7fa005ab28a5cb584a1cce17d925a8f3a8dbf8ab1cbd64790f35c13669cabd",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "sk": {
+      "in_app_locale": "sk",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "5a6459f331472b3b8df1e729fac71666d42acabcaecfae615ad5e5ab3710b559",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "sl-SI": {
+      "in_app_locale": "sl",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "00fb5aae83fa06b7f0e23d365e0ac7e23b8002ed235ad4c41d9c0e02e8cf6c93",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "sv": {
+      "in_app_locale": "sv",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "133351a965d6fa238d7bfe523123f20346faab5ac03e78820f2f052b1d43a283",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "ta-IN": {
+      "in_app_locale": "ta",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "bfdcd545f917c7749e81fd659045d50e3a8e1619206b9e1d3ccbd45e7b6990e6",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "te-IN": {
+      "in_app_locale": "te",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "a86aaa05c96c3672598d57fbe00d71c754f123d603c8114da75adc5e34dce68f",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "th": {
+      "in_app_locale": "th",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "85f0ea39909f88c863cb510052622a7c877776d494d2dbf98942efb8885abd5e",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "tr": {
+      "in_app_locale": "tr",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "b1db0130fd408b2f85c1316b715d069635aabf473d925f0ea203667e01fc2b72",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "uk": {
+      "in_app_locale": "uk",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "4a90f544af3bce2fb0943af7e21de246a70d73bd6fae44d7aff036cef43e3817",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "ur-PK": {
+      "in_app_locale": "ur",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "ca7163c9db37839662bba3823285805e99e1c0de22f41a2ff28a428717feb4a8",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "vi": {
+      "in_app_locale": "vi",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "586d2d9ed59b75e5494fd98982642894fd86ee105e18fe6efe9d5d89857451a1",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "zh-Hans": {
+      "in_app_locale": "zh-Hans",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "6d5d6c39869673ac7f284c85daf25a7db184b1ffff2ac973e0a961ecbf761eb8",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    },
+    "zh-Hant": {
+      "in_app_locale": "zh-Hant",
+      "policy_revision": "79aefe9e3895193756eb7f7c48a72c3098b854d1c0621cd6997d6b00a7cb0908",
+      "description_sha256": "d0ea3e976ac7db24fdd0ab88f206ed9cd5163f57e793ff7563785b67bd390874",
+      "privacy_url": "https://www.smolkin.org/legal/privacy/",
+      "support_url": "https://www.smolkin.org/support/",
+      "marketing_url": "https://smolkapps.com/"
+    }
+  }
+}

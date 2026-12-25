@@ -197,10 +197,14 @@ public enum DecisionPreset: String, CaseIterable, Identifiable {
     /// Human-facing label.
     public var title: String {
         switch self {
-        case .yesNo: return "Yes / No"
-        case .coinFlip: return "Coin Flip"
-        case .rockPaperScissors: return "Rock · Paper · Scissors"
-        case .diceD6: return "Roll a D6"
+        case .yesNo:
+            return String(localized: "Yes / No", comment: "Preset chip title for Yes or No choice")
+        case .coinFlip:
+            return String(localized: "Coin Flip", comment: "Preset chip title for flipping a coin")
+        case .rockPaperScissors:
+            return String(localized: "Rock · Paper · Scissors", comment: "Preset chip title for Rock Paper Scissors")
+        case .diceD6:
+            return String(localized: "Roll a D6", comment: "Preset chip title for rolling a 6-sided die")
         }
     }
 
@@ -217,10 +221,24 @@ public enum DecisionPreset: String, CaseIterable, Identifiable {
     /// The options this preset loads.
     public var options: [String] {
         switch self {
-        case .yesNo: return ["Yes", "No"]
-        case .coinFlip: return ["Heads", "Tails"]
-        case .rockPaperScissors: return ["Rock", "Paper", "Scissors"]
-        case .diceD6: return ["1", "2", "3", "4", "5", "6"]
+        case .yesNo:
+            return [
+                String(localized: "Yes", comment: "Affirmative option in Yes/No preset"),
+                String(localized: "No", comment: "Negative option in Yes/No preset")
+            ]
+        case .coinFlip:
+            return [
+                String(localized: "Heads", comment: "Heads side of a coin flip"),
+                String(localized: "Tails", comment: "Tails side of a coin flip")
+            ]
+        case .rockPaperScissors:
+            return [
+                String(localized: "Rock", comment: "Rock choice in Rock Paper Scissors"),
+                String(localized: "Paper", comment: "Paper choice in Rock Paper Scissors"),
+                String(localized: "Scissors", comment: "Scissors choice in Rock Paper Scissors")
+            ]
+        case .diceD6:
+            return ["1", "2", "3", "4", "5", "6"]
         }
     }
 }

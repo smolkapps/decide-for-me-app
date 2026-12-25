@@ -1,0 +1,1 @@
+loting,keuze,beslissing,dobbelsteen,avondeten,beurt,steen,papier,schaar,ja,nee,d6,toeval

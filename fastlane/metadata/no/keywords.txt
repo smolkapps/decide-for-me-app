@@ -1,0 +1,1 @@
+kron,mynt,trekning,slump,avgjørelse,middag,tur,stein,saks,papir,ja,nei,d6,lodd

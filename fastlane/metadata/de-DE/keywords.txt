@@ -1,0 +1,1 @@
+kopf,zahl,zufall,entscheidung,auslosen,los,schere,stein,papier,ja,nein,abendessen,auswahl

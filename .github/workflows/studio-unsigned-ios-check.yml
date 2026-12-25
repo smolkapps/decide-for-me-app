@@ -27,6 +27,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Verify localization catalogs and store metadata
+        run: python3 -m unittest tests/test_localization_catalog.py
+
       - name: Select Xcode 26 (fall back to latest available)
         run: |
           if [[ "$RUNNER_NAME" == studio-* ]]; then

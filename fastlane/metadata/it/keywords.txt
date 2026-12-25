@@ -1,0 +1,1 @@
+moneta,sorteggio,decisione,opzioni,cena,turno,sasso,carta,forbici,sì,no,d6,caso

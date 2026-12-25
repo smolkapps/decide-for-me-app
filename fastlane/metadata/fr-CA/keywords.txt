@@ -1,0 +1,1 @@
+aléatoire,pièce,décision,souper,dîner,tour,roche,papier,ciseaux,oui,non,d6,sort,pige

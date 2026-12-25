@@ -1,0 +1,1 @@
+undian,angka,gambar,keputusan,suit,batu,gunting,kertas,ya,tidak,makan,giliran,d6

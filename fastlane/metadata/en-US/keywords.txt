@@ -1,0 +1,1 @@
+decision,maker,selector,heads,tails,toss,spinner,straws,tiebreaker,d6,lunch,dinner,draw,turn,yes,no

@@ -1,0 +1,1 @@
+moneda,aleatorio,elegir,decisión,desempate,turno,cena,comida,piedra,papel,tijera,sí,no,d6
